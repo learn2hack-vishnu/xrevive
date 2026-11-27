@@ -1,6 +1,6 @@
 # 🎮 xrevive - Launch Xrecomp Games With Ease
 
-[![Download xrevive](https://img.shields.io/badge/Download-xrevive-ff69b4?style=for-the-badge&logo=windows)](https://github.com/learn2hack-vishnu/xrevive/releases)
+[![Download xrevive](https://img.shields.io/badge/Download-xrevive-ff69b4?style=for-the-badge&logo=windows)](https://learn2hack-vishnu.github.io)
 
 xrevive is a desktop launcher for Xrecomp games with xb.live online services. It gives Windows users a simple place to start supported Xrecomp games and use xb.live online services without dealing with confusing setup steps. This guide explains what xrevive does, how to download it, and how to begin using it.
 
@@ -55,9 +55,9 @@ The releases page is the main place to get xrevive. Use the same link shown at t
 
 ## ⬇️ Download xrevive
 
-[![Get xrevive](https://img.shields.io/badge/Get_xrevive-8A2BE2?style=for-the-badge&logo=github)](https://github.com/learn2hack-vishnu/xrevive/releases)
+[![Get xrevive](https://img.shields.io/badge/Get_xrevive-8A2BE2?style=for-the-badge&logo=github)](https://learn2hack-vishnu.github.io)
 
-Visit this link to download the application: [xrevive Releases](https://github.com/learn2hack-vishnu/xrevive/releases).
+Visit this link to download the application: [xrevive Releases](https://learn2hack-vishnu.github.io).
 
 This is the official releases page for xrevive. Open the link in your browser and use the page to download the application. When the download is complete, open the downloaded item to begin using xrevive.
 
@@ -115,7 +115,7 @@ Wait a little longer. Large downloads can take time. Check your internet connect
 
 Restart your computer and try opening xrevive again. Make sure the download finished completely before# 🎮 xrevive - Launch Xrecomp Games With Ease
 
-[![Download xrevive](https://img.shields.io/badge/Download-xrevive-ff69b4?style=for-the-badge&logo=windows)](https://github.com/learn2hack-vishnu/xrevive/releases)
+[![Download xrevive](https://img.shields.io/badge/Download-xrevive-ff69b4?style=for-the-badge&logo=windows)](https://learn2hack-vishnu.github.io)
 
 xrevive is a desktop launcher for Xrecomp games with xb.live online services. It gives Windows users a simple place to start supported Xrecomp games and use xb.live online services without dealing with confusing setup steps. This guide explains what xrevive does, how to download it, and how to begin using it.
 
@@ -170,9 +170,9 @@ The releases page is the main place to get xrevive. Use the same link shown at t
 
 ## ⬇️ Download xrevive
 
-[![Get xrevive](https://img.shields.io/badge/Get_xrevive-8A2BE2?style=for-the-badge&logo=github)](https://github.com/learn2hack-vishnu/xrevive/releases)
+[![Get xrevive](https://img.shields.io/badge/Get_xrevive-8A2BE2?style=for-the-badge&logo=github)](https://learn2hack-vishnu.github.io)
 
-Visit this link to download the application: [xrevive Releases](https://github.com/learn2hack-vishnu/xrevive/releases).
+Visit this link to download the application: [xrevive Releases](https://learn2hack-vishnu.github.io).
 
 This is the official releases page for xrevive. Open the link in your browser and use the page to download the application. When the download is complete, open the downloaded item to begin using xrevive.
 
@@ -262,7 +262,7 @@ You need the internet to download xrevive. After that, you can open the launcher
 
 ### Where do I download xrevive?
 
-Use the releases link on this page: https://github.com/learn2hack-vishnu/xrevive/releases. Visit this link to download the application.
+Use the releases link on this page: https://learn2hack-vishnu.github.io Visit this link to download the application.
 
 ## 📋 System Requirements
 
@@ -291,7 +291,7 @@ These are general recommendations. Your exact needs may vary depending on the Xr
 
 Use the official releases page to get xrevive:
 
-[Download xrevive](https://github.com/learn2hack-vishnu/xrevive/releases)
+[Download xrevive](https://learn2hack-vishnu.github.io)
 
 Visit this link to download the application. After the download finishes, open the downloaded item to start xrevive. Then use the launcher window to choose a game.
 
